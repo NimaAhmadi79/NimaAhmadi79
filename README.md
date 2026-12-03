@@ -3,7 +3,7 @@
 🎓 **M.Sc. Student in Artificial Intelligence for Science and Technology**  
 📍 University of Milano-Bicocca, Italy
 
-I'm a Computer Engineer specializing in **Artificial Intelligence, Deep Learning, and Computer Vision**. My work focuses on developing and evaluating machine learning models, image classification, explainable AI, and practical AI applications.
+I'm a Computer Engineer specializing in **Artificial Intelligence, Deep Learning, and Computer Vision**. My work focuses on developing and evaluating machine learning models, image classification, and practical AI applications.
 
 ### 🔬 Technical Interests
 - **Computer Vision:** Image Classification, Image Processing, OCR
